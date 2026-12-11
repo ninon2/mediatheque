@@ -4,7 +4,7 @@
 > rejouées à la main : les résultats ci-dessous sont ceux que le comportement des outils produit et que le code
 > permet de prédire. Ceux marqués ✅ ont été vérifiés en terminal (tests, curl, tsc). À confirmer au navigateur avant le rendu.
 
-Dépôt git : _(à renseigner)_
+Dépôt git : https://github.com/ninon2/mediatheque
 
 ---
 
